@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ccaton89.github.io/olean-roof-estimate/sitemap.xml
